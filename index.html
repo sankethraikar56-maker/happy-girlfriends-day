@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Girlfriend's Day ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff4d88,#ff80ab,#ffd1dc);
+overflow-x:hidden;
+color:white;
+text-align:center;
+}
+
+.container{
+padding:30px 20px;
+max-width:700px;
+margin:auto;
+}
+
+h1{
+font-size:50px;
+margin-top:20px;
+animation:glow 2s infinite alternate;
+}
+
+.subtitle{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.photo{
+width:320px;
+max-width:90%;
+border-radius:25px;
+border:5px solid white;
+box-shadow:0 0 25px rgba(255,255,255,.5);
+}
+
+.name{
+font-size:55px;
+font-weight:bold;
+margin:20px 0;
+}
+
+.message{
+font-size:20px;
+line-height:1.8;
+padding:20px;
+background:rgba(255,255,255,.15);
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+
+button{
+margin-top:30px;
+padding:15px 40px;
+font-size:20px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff2d75;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#love{
+display:none;
+margin-top:30px;
+font-size:28px;
+animation:fade 1s;
+}
+
+.heart{
+position:fixed;
+color:white;
+font-size:25px;
+animation:fall 5s linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-100px);}
+100%{transform:translateY(100vh);}
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px white;}
+to{text-shadow:0 0 30px white;}
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❤️ Happy Girlfriend's Day ❤️</h1>
+
+<p class="subtitle">
+Every moment with you is my favorite moment.
+</p>
+
+<img src="couple.jpg" class="photo">
+
+<div class="name">❤️ SONU ❤️</div>
+
+<div class="message">
+You are my today and all of my tomorrows. ❤️<br><br>
+
+Thank you for making my life beautiful,
+for standing beside me,
+and for loving me exactly as I am.<br><br>
+
+No matter what happens,
+I'll always choose you.
+I love you more every single day. 🌹
+</div>
+
+<button onclick="love()">
+Click Here ❤️
+</button>
+
+<div id="love">
+💖 I LOVE YOU FOREVER 💖<br><br>
+Happy Girlfriend's Day My Love ❤️
+</div>
+
+</div>
+
+<script>
+
+function love(){
+document.getElementById("love").style.display="block";
+}
+
+function hearts(){
+const h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(20+Math.random()*25)+"px";
+h.style.animationDuration=(3+Math.random()*3)+"s";
+document.body.appendChild(h);
+
+setTimeout(()=>{
+h.remove();
+},6000);
+}
+
+setInterval(hearts,250);
+
+</script>
+
+</body>
+</html>
